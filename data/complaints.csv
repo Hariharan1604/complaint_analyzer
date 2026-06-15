@@ -1,0 +1,26 @@
+text,category,urgency
+"My landlord is threatening to evict me by force",harassment,1
+"Someone stole my vehicle from the parking lot",criminal,1
+"My tenant has not paid rent for 3 months",property,0
+"The contractor did not complete the work as per agreement",civil,0
+"I was physically assaulted outside my office yesterday",criminal,1
+"My neighbor is encroaching on my land boundary",property,0
+"My husband is abusing me daily and threatening my life",harassment,1
+"The company did not refund my money after cancellation",civil,0
+"Unknown persons broke into my house last night",criminal,1
+"I received threatening calls from an unknown number",harassment,1
+"My business partner cheated me in a property deal",civil,0
+"There is an illegal construction blocking my house entrance",property,0
+"I was harassed by my employer and forced to resign",harassment,1
+"My ex-wife is not allowing me to meet my children",civil,0
+"A group of men attacked me near the railway station",criminal,1
+"My landlord cut off water and electricity to force me out",harassment,1
+"The bank is charging extra interest without my consent",civil,0
+"My neighbor plays loud music every night disturbing my peace",harassment,0
+"Someone forged my signature on a property document",criminal,1
+"The builder has not given possession after full payment",property,0
+"I was robbed at knifepoint near my home",criminal,1
+"My employer did not pay salary for two months",civil,0
+"My wife filed a false complaint against me",civil,0
+"Illegal encroachment on government land near my plot",property,0
+"I received death threats from my business rival",harassment,1
